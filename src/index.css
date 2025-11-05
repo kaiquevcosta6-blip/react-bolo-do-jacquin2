@@ -1,0 +1,21 @@
+*{
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-sizing: border-box;
+  font-family: "bellota", system-ui;
+}
+
+:root{
+  --corBackground: #fff6e8;
+  --corPricipal: #ffd188;
+  --corClara: #ffffff;
+  --corEscura: #000000;
+  --alturaRodape:60px;
+  --fontlogo: "julius San One", sans-serif;
+  --contComplementar: "Belota", system-ui;
+}
+
+body{
+  background-color: var(--corBackground);
+}
